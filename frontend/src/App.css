@@ -1,0 +1,91 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-nav {
+  background-color: rgba(100, 108, 255, 0.1);
+  border-bottom: 1px solid rgba(100, 108, 255, 0.2);
+  padding: 1em 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-logo h1 {
+  margin: 0;
+  font-size: 1.5em;
+  background: linear-gradient(135deg, #646cff 0%, #535bf2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5em;
+}
+
+.nav-links a {
+  color: rgba(255, 255, 255, 0.87);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.25s;
+}
+
+.nav-links a:hover {
+  color: #646cff;
+}
+
+.app-main {
+  flex: 1;
+  padding: 0;
+}
+
+.app-footer {
+  background-color: rgba(100, 108, 255, 0.05);
+  border-top: 1px solid rgba(100, 108, 255, 0.1);
+  padding: 1.5em 2em;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.875em;
+}
+
+@media (prefers-color-scheme: light) {
+  .app-nav {
+    background-color: rgba(100, 108, 255, 0.05);
+    border-bottom-color: rgba(100, 108, 255, 0.1);
+  }
+
+  .nav-links a {
+    color: #213547;
+  }
+
+  .nav-links a:hover {
+    color: #646cff;
+  }
+
+  .app-footer {
+    background-color: rgba(100, 108, 255, 0.02);
+    border-top-color: rgba(100, 108, 255, 0.05);
+    color: rgba(0, 0, 0, 0.5);
+  }
+}
+
+@media (max-width: 768px) {
+  .app-nav {
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+  }
+
+  .nav-logo h1 {
+    font-size: 1.25em;
+  }
+}

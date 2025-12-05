@@ -1,0 +1,146 @@
+.post-detail-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2em;
+}
+
+.error-message {
+  background-color: rgba(220, 53, 69, 0.1);
+  border: 1px solid #dc3545;
+  color: #dc3545;
+  padding: 1em;
+  border-radius: 8px;
+  margin-bottom: 1em;
+}
+
+.post-detail-card {
+  margin-bottom: 2em;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5em;
+}
+
+.post-title {
+  margin: 0;
+  font-size: 2em;
+  color: #646cff;
+}
+
+.post-date {
+  font-size: 0.875em;
+  color: rgba(255, 255, 255, 0.6);
+  white-space: nowrap;
+}
+
+.post-author {
+  font-weight: 500;
+  margin-bottom: 1em;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.1em;
+}
+
+.post-content {
+  margin: 1em 0;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  font-size: 1.1em;
+}
+
+.comments-section {
+  margin-top: 3em;
+}
+
+.comments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5em;
+}
+
+.comments-header h2 {
+  margin: 0;
+}
+
+.comment-form-card {
+  margin-bottom: 2em;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1em;
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.comment-card {
+  background-color: rgba(100, 108, 255, 0.05);
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5em;
+}
+
+.comment-author {
+  font-weight: 600;
+  color: #646cff;
+}
+
+.comment-date {
+  font-size: 0.875em;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.comment-content {
+  margin: 0.5em 0;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.comment-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.5em;
+}
+
+@media (prefers-color-scheme: light) {
+  .post-date,
+  .comment-date {
+    color: rgba(0, 0, 0, 0.5);
+  }
+
+  .post-author {
+    color: rgba(0, 0, 0, 0.7);
+  }
+
+  .comment-card {
+    background-color: rgba(100, 108, 255, 0.03);
+  }
+}
+
+@media (max-width: 768px) {
+  .post-header,
+  .comment-header {
+    flex-direction: column;
+    gap: 0.5em;
+    align-items: flex-start;
+  }
+
+  .comments-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1em;
+  }
+}
+
